@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SHS Science Hub</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7ff;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(90deg,#0f172a,#1e3a8a);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* LOGO */
+
+.logo{
+    width:100px;
+    height:100px;
+    object-fit:contain;
+    border-radius:50%;
+    background:white;
+    padding:5px;
+    margin-bottom:10px;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+header p{
+    margin:5px;
+}
+
+/* NAVBAR */
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    background:white;
+    padding:10px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav button{
+    margin:5px;
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    background:#e5e7eb;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+nav button:hover{
+    background:#c7d2fe;
+}
+
+/* CONTENT */
+
+.container{
+    padding:20px;
+}
+
+.section{
+    display:none;
+}
+
+.card{
+    background:white;
+    margin:15px 0;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+/* ACCORDION */
+
+.lesson-title{
+    padding:15px;
+    background:#1e3a8a;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* LESSON CONTENT */
+
+.lesson-content{
+    padding:15px;
+    display:none;
+    line-height:1.7;
+}
+
+/* QUIZ */
+
+button.answer{
+    width:100%;
+    margin:8px 0;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#1e3a8a;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button.answer:hover{
+    background:#0f172a;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:8px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* LIVE BUTTON */
+
+.live-btn{
+    display:inline-block;
+    background:red;
+    color:white;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:8px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* VIDEO */
+
+video{
+    width:100%;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <!-- LOGO -->
+    <img src="Logo.png" class="logo" alt="Website Logo">
+
+    <h1>SHS Science Hub</h1>
+
+    <p>Physics & Chemistry Made Simple</p>
+
+    <p><b>Teacher: Professor Mutawakkil</b></p>
+
+</header>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <button onclick="show('home')">Home</button>
+
+    <button onclick="show('physics')">Physics</button>
+
+    <button onclick="show('chemistry')">Chemistry</button>
+
+    <button onclick="show('quiz')">Quiz</button>
+
+    <button onclick="show('videos')">Video Lessons</button>
+
+    <button onclick="show('live')">Live Class</button>
+
+    <button onclick="show('contact')">Contact</button>
+
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+
+<div id="home" class="section" style="display:block;">
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            Welcome 👋
+        </div>
+
+        <div class="lesson-content" style="display:block;">
+
+            <p>
+            Welcome to SHS Science Hub —
+            a platform designed to help SHS students understand Physics and Chemistry easily.
+            </p>
+
+            <p>
+            Lessons include explanations, formulas,
+            quizzes, videos, and live classes.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- PHYSICS -->
+
+<div id="physics" class="section">
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            📘 Motion
+        </div>
+
+        <div class="lesson-content">
+
+            <p><b>Meaning:</b> Motion is the change in position of an object over time.</p>
+
+            <p><b>Formula:</b></p>
+
+            0
+
+            <p><b>Explanation:</b> This formula is used when acceleration is constant.</p>
+
+            <p><b>Example:</b> A car starts at 2m/s and accelerates at 3m/s² for 4 seconds.</p>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            📘 Force
+        </div>
+
+        <div class="lesson-content">
+
+            <p><b>Meaning:</b> Force is a push or pull that changes motion.</p>
+
+            <p><b>Formula:</b></p>
+
+            1
+
+            <p><b>Explanation:</b> Force depends on mass and acceleration.</p>
+
+            <p><b>Example:</b> 5kg × 2m/s² = 10N</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CHEMISTRY -->
+
+<div id="chemistry" class="section">
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            ⚗️ Mole Concept
+        </div>
+
+        <div class="lesson-content">
+
+            <p><b>Meaning:</b> One mole contains 6.02 × 10²³ particles.</p>
+
+            <p><b>Formula:</b></p>
+
+            2
+
+            <p><b>Explanation:</b> Used for mole calculations in Chemistry.</p>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            ⚗️ Acids & Bases
+        </div>
+
+        <div class="lesson-content">
+
+            <p><b>Acids:</b> Produce H⁺ ions.</p>
+
+            <p><b>Bases:</b> Produce OH⁻ ions.</p>
+
+            <p><b>Example:</b> HCl is an acid while NaOH is a base.</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- QUIZ -->
+
+<div id="quiz" class="section">
+
+    <div class="card">
+
+        <div class="lesson-title">
+            🧪 Science Quiz
+        </div>
+
+        <div class="lesson-content" style="display:block;">
+
+            <p id="q">Loading question...</p>
+
+            <div id="options"></div>
+
+            <p id="result"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- VIDEO LESSONS -->
+
+<div id="videos" class="section">
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            🎥 Motion Lesson
+        </div>
+
+        <div class="lesson-content">
+
+            <video controls>
+                <source src="videos/motion.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <div class="lesson-title" onclick="toggle(this)">
+            🎥 Force Lesson
+        </div>
+
+        <div class="lesson-content">
+
+            <video controls>
+                <source src="videos/force.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- LIVE CLASS -->
+
+<div id="live" class="section">
+
+    <div class="card">
+
+        <div class="lesson-title">
+            🔴 Live Class
+        </div>
+
+        <div class="lesson-content" style="display:block;">
+
+            <p>
+            Join the live Physics & Chemistry class with Professor Mutawakkil.
+            </p>
+
+            <a href="https://meet.google.com/"
+               target="_blank"
+               class="live-btn">
+
+               🔴 Join Live Class
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div id="contact" class="section">
+
+    <div class="card">
+
+        <div class="lesson-title">
+            📞 Contact Professor Mutawakkil
+        </div>
+
+        <div class="lesson-content" style="display:block;">
+
+            <p>
+            Need help with Physics or Chemistry?
+            Contact the teacher directly.
+            </p>
+
+            <a class="whatsapp"
+               href="https://wa.me/233244187270"
+               target="_blank">
+
+               💬 Chat on WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 SHS Science Hub | Built for SHS Students 🇬🇭
+
+</footer>
+
+<script>
+
+/* NAVIGATION */
+
+function show(id){
+
+    document.querySelectorAll(".section").forEach(section=>{
+        section.style.display="none";
+    });
+
+    document.getElementById(id).style.display="block";
+}
+
+/* ACCORDION */
+
+function toggle(element){
+
+    let content = element.nextElementSibling;
+
+    if(content.style.display==="block"){
+        content.style.display="none";
+    }
+
+    else{
+        content.style.display="block";
+    }
+}
+
+/* QUIZ SYSTEM */
+
+let questions = [
+
+{
+q:"What is the formula for force?",
+
+a:[
+{text:"F = ma", correct:true},
+{text:"F = m + a", correct:false},
+{text:"F = m/a", correct:false}
+]
+},
+
+{
+q:"What is V = IR called?",
+
+a:[
+{text:"Ohm's Law", correct:true},
+{text:"Newton's Law", correct:false},
+{text:"Boyle's Law", correct:false}
+]
+},
+
+{
+q:"What does one mole contain?",
+
+a:[
+{text:"6.02 × 10²³ particles", correct:true},
+{text:"Mass only", correct:false},
+{text:"Energy", correct:false}
+]
+}
+
+];
+
+let index = 0;
+
+function loadQuiz(){
+
+    let current = questions[index];
+
+    document.getElementById("q").innerText =
+    (index+1)+". "+current.q;
+
+    let options = document.getElementById("options");
+
+    options.innerHTML="";
+
+    current.a.forEach(option=>{
+
+        let btn = document.createElement("button");
+
+        btn.className="answer";
+
+        btn.innerText=option.text;
+
+        btn.onclick=function(){
+
+            document.getElementById("result").innerText =
+            option.correct ? "Correct ✅" : "Wrong ❌";
+
+            setTimeout(()=>{
+
+                index = (index + 1) % questions.length;
+
+                document.getElementById("result").innerText="";
+
+                loadQuiz();
+
+            },1200);
+        };
+
+        options.appendChild(btn);
+
+    });
+}
+
+loadQuiz();
+
+</script>
+
+</body>
+</html>
